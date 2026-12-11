@@ -9,7 +9,7 @@ body{font-family:Arial,sans-serif;margin:0;background:#f4f6f9;text-align:center}
 header{background:#0d47a1;color:white;padding:30px 15px}
 header img{width:150px;height:150px;border-radius:50%;object-fit:cover;border:4px solid white}
 section{background:white;margin:20px;padding:20px;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,.1)}
-input,select{width:90%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:8px}
+input,select,textarea{width:90%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:8px}
 button{background:#25D366;color:white;border:none;padding:14px 25px;border-radius:8px;font-size:16px}
 .whatsapp{display:inline-block;background:#25D366;color:white;padding:14px 25px;border-radius:30px;text-decoration:none;font-size:18px;margin:10px}
 table{width:100%;border-collapse:collapse}
@@ -35,16 +35,26 @@ th{background:#0d47a1;color:white}
 <section>
 <h2>Admission Form</h2>
 <input id="name" placeholder="Student Ka Naam">
+<input id="father" placeholder="Walid Ka Naam">
+<input id="cnic" placeholder="Walid Ka CNIC (12345-1234567-1)">
+<input id="age" type="number" placeholder="Student Ki Umar">
 <input id="phone" placeholder="Mobile Number">
+<input id="school" placeholder="School Ka Naam">
+<textarea id="address" placeholder="Ghar Ka Address"></textarea>
 <select id="class"><option>Class 9</option><option>Class 10</option></select>
 <br><button onclick="sendForm()">Admission Ke Liye Bhejen</button>
 </section>
 <script>
 function sendForm(){
-let n=document.getElementById('name').value;
-let p=document.getElementById('phone').value;
-let c=document.getElementById('class').value;
-let msg='Assalamualaikum, Admission chahiye. Name: '+n+' Phone: '+p+' Class: '+c;
+let msg='Assalamualaikum, Admission Form\n'+
+'Student: '+document.getElementById('name').value+'\n'+
+'Walid: '+document.getElementById('father').value+'\n'+
+'Walid CNIC: '+document.getElementById('cnic').value+'\n'+
+'Umar: '+document.getElementById('age').value+'\n'+
+'Mobile: '+document.getElementById('phone').value+'\n'+
+'School: '+document.getElementById('school').value+'\n'+
+'Address: '+document.getElementById('address').value+'\n'+
+'Class: '+document.getElementById('class').value;
 window.open('https://wa.me/923040525661?text='+encodeURIComponent(msg),'_blank');
 }
 </script>
