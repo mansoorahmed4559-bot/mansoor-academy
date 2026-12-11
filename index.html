@@ -1,13 +1,52 @@
 <!DOCTYPE html>
-<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mansoor Academy</title>
-<style>body{font-family:Arial;margin:0;background:#f4f6f9}header{background:#0d47a1;color:#fff;text-align:center;padding:30px}nav{background:#08306b;text-align:center;padding:12px}nav a{color:#fff;text-decoration:none;margin:0 10px}.box{background:#fff;margin:20px;padding:20px;border-radius:12px}.course{background:#e3f2fd;padding:15px;margin:10px 0;border-radius:8px}button{background:#0d47a1;color:#fff;border:0;padding:12px;width:100%;border-radius:8px}footer{background:#08306b;color:#fff;text-align:center;padding:15px}img{width:100%;display:block}</style>
-</head><body>
-<header><h1>Mansoor Academy</h1><p>Ilm, Akhlaq aur Kamyabi</p></header>
-<img src="IMG-20261211-WA8701.jpg">
-<nav><a href="#">Home</a><a href="#courses">Courses</a><a href="#contact">Contact</a></nav>
-<div class="box"><h2>Welcome to Mansoor Academy</h2><p>Class 1 se 12 tak tamam subjects ki behtreen tayyari.</p><button onclick="alert('Admission Open!')">Admission Open - Apply Now</button></div>
-<div class="box" id="courses"><h2>Hamare Courses</h2><div class="course"><b>Class 9th & 10th</b> - Board Preparation</div><div class="course"><b>Class 11th & 12th</b> - FSc / ICS / FA</div><div class="course"><b>English & Computer</b></div></div>
-<div class="box" id="contact"><h2>Contact</h2><p>Karachi, Pakistan</p><p>Timing: 3 PM to 9 PM</p></div>
-<footer>© 2026 Mansoor Academy</footer>
-</body></html>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#f4f6f9;text-align:center}
+header{background:#0d47a1;color:white;padding:30px 15px}
+header img{width:150px;height:150px;border-radius:50%;object-fit:cover;border:4px solid white}
+section{background:white;margin:20px;padding:20px;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+input,select{width:90%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:8px}
+button{background:#25D366;color:white;border:none;padding:14px 25px;border-radius:8px;font-size:16px}
+.whatsapp{display:inline-block;background:#25D366;color:white;padding:14px 25px;border-radius:30px;text-decoration:none;font-size:18px;margin:10px}
+table{width:100%;border-collapse:collapse}
+td,th{border:1px solid #ddd;padding:12px}
+th{background:#0d47a1;color:white}
+</style>
+</head>
+<body>
+<header>
+<img src="IMG-20261211-WA8701.jpg" alt="Mansoor Ahmed">
+<h1>Mansoor Academy</h1>
+<p>Best Coaching for Class 9 & 10</p>
+<a class="whatsapp" href="https://wa.me/923040525661" target="_blank">WhatsApp Par Rabta Karen</a>
+</header>
+<section>
+<h2>Courses Aur Fees</h2>
+<table>
+<tr><th>Class</th><th>Monthly Fees</th></tr>
+<tr><td>Class 9</td><td>Rs. 2000</td></tr>
+<tr><td>Class 10</td><td>Rs. 2500</td></tr>
+</table>
+</section>
+<section>
+<h2>Admission Form</h2>
+<input id="name" placeholder="Student Ka Naam">
+<input id="phone" placeholder="Mobile Number">
+<select id="class"><option>Class 9</option><option>Class 10</option></select>
+<br><button onclick="sendForm()">Admission Ke Liye Bhejen</button>
+</section>
+<script>
+function sendForm(){
+let n=document.getElementById('name').value;
+let p=document.getElementById('phone').value;
+let c=document.getElementById('class').value;
+let msg='Assalamualaikum, Admission chahiye. Name: '+n+' Phone: '+p+' Class: '+c;
+window.open('https://wa.me/923040525661?text='+encodeURIComponent(msg),'_blank');
+}
+</script>
+</body>
+</html>
